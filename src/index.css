@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #E8E0D8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+.app-root {
+  width: 100%;
+  min-height: 100dvh;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-stage {
+  padding: 50px 100px;
+}
+
+.phone-shell {
+  max-width: 100%;
+}
+
+@media (max-width: 500px) {
+  body {
+    align-items: stretch;
+  }
+
+  .app-root {
+    min-height: 100dvh;
+    padding: 0;
+    align-items: stretch;
+  }
+
+  .app-stage {
+    width: 100%;
+    min-height: 100dvh;
+    padding: 0;
+  }
+
+  .phone-shell {
+    width: 100%;
+    max-width: none;
+    min-height: 100dvh;
+    border-radius: 0;
+    box-shadow: none;
+  }
+}
+
+input::placeholder {
+  color: #B5A99F;
+}
+
+input:focus {
+  outline: none;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4B5A8;
+  border-radius: 4px;
+}
+
+@keyframes deleteProgress {
+  from {
+    width: 0%;
+  }
+
+  to {
+    width: 100%;
+  }
+}
